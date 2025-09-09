@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mnist-streamlit
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mnist-streamlit
+  template:
+    metadata:
+      labels:
+        app: mnist-streamlit
+    spec:
+      containers:
+      - name: streamlit
+        image: mnist-retrain-demo:latest
+        ports:
+        - containerPort: 8501
