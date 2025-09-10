@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         IMAGE_NAME = "mnist-retrain-demo"
-        DOCKER_REGISTRY = "Docker.io/anas974"           // Replace with your Docker registry URL
+        DOCKER_REGISTRY = "docker.io/anas974"           // Replace with your Docker registry URL
         KUBE_CONFIG_CREDENTIALS_ID = "kubeconfig-cred-id"  // Jenkins credential ID for kubeconfig file
         DOCKER_CREDENTIALS_ID = "docker-hub-token"             // Jenkins credential ID for Docker registry credentials
     }
